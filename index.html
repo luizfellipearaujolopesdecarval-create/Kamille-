@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para o Amor da Minha Vida ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:linear-gradient(180deg,#000,#111,#222);
+font-family:Arial,sans-serif;
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+h1{
+font-size:45px;
+margin-top:60px;
+}
+
+p{
+font-size:22px;
+margin:25px;
+line-height:1.7;
+}
+
+img{
+width:260px;
+border-radius:20px;
+margin:20px;
+box-shadow:0 0 25px white;
+}
+
+button{
+padding:15px 35px;
+font-size:20px;
+border:none;
+border-radius:30px;
+background:white;
+color:black;
+cursor:pointer;
+margin:30px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#mensagem{
+display:none;
+font-size:26px;
+margin:40px;
+animation:aparece 1.5s;
+}
+
+@keyframes aparece{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.coracao{
+position:fixed;
+top:-20px;
+color:white;
+font-size:22px;
+animation:cair linear forwards;
+pointer-events:none;
+}
+
+@keyframes cair{
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<h1>❤️ Para Kamille ❤️</h1>
+
+<p>
+Meu amor por você é infinito e verdadeiro.
+Eu não tenho palavras pra dizer o quanto te amo, meu amor.
+Você é a melhor parte dos meus dias, a pessoa que faz meu coração bater mais forte.
+Obrigado por existir e por fazer minha vida muito mais feliz.
+Eu te amo infinitamente. 🤍
+</p>
+
+<!-- COLOQUE SUA FOTO AQUI -->
+<img src="foto.jpg">
+
+<br>
+
+<button onclick="mostrarMensagem()">Clique aqui ❤️</button>
+
+<div id="mensagem">
+Eu vou te amar hoje, amanhã e por toda a eternidade. 🤍
+</div>
+
+<script>
+
+function mostrarMensagem(){
+document.getElementById("mensagem").style.display="block";
+}
+
+function criarCoracao(){
+
+const coracao=document.createElement("div");
+
+coracao.classList.add("coracao");
+
+coracao.innerHTML="🤍";
+
+coracao.style.left=Math.random()*100+"vw";
+
+coracao.style.animationDuration=(Math.random()*4+3)+"s";
+
+document.body.appendChild(coracao);
+
+setTimeout(()=>{
+coracao.remove();
+},7000);
+
+}
+
+setInterval(criarCoracao,250);
+
+</script>
+
+</body>
+  </html>
