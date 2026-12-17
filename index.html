@@ -1,149 +1,288 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para o Amor da Minha Vida ❤️</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f1e8" />
+    <title>Luiz & Kamille — Nossa História</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%99%A5%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
 
-<style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
+    <header class="hero">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="brand" href="#inicio">L <span>&</span> K</a>
+        <a class="nav-link" href="#nossa-historia">nossa história</a>
+      </nav>
 
-body{
-background:linear-gradient(180deg,#000,#111,#222);
-font-family:Arial,sans-serif;
-color:white;
-overflow-x:hidden;
-text-align:center;
-}
+      <div class="hero-content" id="inicio">
+        <p class="eyebrow">18 DE DEZEMBRO DE 2025</p>
+        <h1>
+          Luiz
+          <span class="heart" aria-hidden="true">♥</span>
+          Kamille
+        </h1>
+        <p class="hero-copy">Se pararmos pra lembrar o que já aconteceu até aqui...</p>
+        <a class="scroll-cue" href="#nossa-historia">
+          <span>descer</span>
+          <span class="scroll-line"></span>
+        </a>
+      </div>
 
-h1{
-font-size:45px;
-margin-top:60px;
-}
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+    </header>
 
-p{
-font-size:22px;
-margin:25px;
-line-height:1.7;
-}
+    <main>
+      <section class="timeline-section" id="nossa-historia">
+        <div class="timeline-heading reveal">
+          <h2>O primeiro ano de muitos</h2>
+          <p>Os melhores momentos da minha melhor escolha</p>
+        </div>
 
-img{
-width:260px;
-border-radius:20px;
-margin:20px;
-box-shadow:0 0 25px white;
-}
+        <div class="timeline">
+          <div class="timeline-progress" aria-hidden="true"></div>
 
-button{
-padding:15px 35px;
-font-size:20px;
-border:none;
-border-radius:30px;
-background:white;
-color:black;
-cursor:pointer;
-margin:30px;
-transition:.3s;
-}
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>01</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-1.jpg" alt="Primeiro momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Bem antes, mesmo de sermos namorados, já estávamos mais que juntos.</p>
+            </div>
+          </article>
 
-button:hover{
-transform:scale(1.08);
-}
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>02</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-2.jpg" alt="Segundo momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Então, no dia 18 de dezembro de 2025, tomei a melhor decisão da minha vida: pedir você em namoro.</p>
+            </div>
+          </article>
 
-#mensagem{
-display:none;
-font-size:26px;
-margin:40px;
-animation:aparece 1.5s;
-}
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>03</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-3.jpg" alt="Terceiro momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Me encantei tanto pelos seus olhos, pois neles vejo toda a sua beleza.</p>
+            </div>
+          </article>
 
-@keyframes aparece{
-from{
-opacity:0;
-transform:translateY(20px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
-}
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>04</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-4.jpg" alt="Quarto momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Você estava sempre comigo, ao meu lado, sendo a minha companheira em todos os momentos bons ou ruins.</p>
+            </div>
+          </article>
 
-.coracao{
-position:fixed;
-top:-20px;
-color:white;
-font-size:22px;
-animation:cair linear forwards;
-pointer-events:none;
-}
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>05</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-5.jpg" alt="Quinto momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Tivemos momentos incríveis juntos, dignos de séries de romance. Não existe momento com você que não seja memorável.</p>
+            </div>
+          </article>
 
-@keyframes cair{
-to{
-transform:translateY(110vh);
-opacity:0;
-}
-}
-</style>
-</head>
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>06</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-6.jpg" alt="Sexto momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Foi a primeira pessoa e será a única que me acompanhou como par em um casamento.</p>
+            </div>
+          </article>
 
-<body>
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>07</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-7.jpg" alt="Sétimo momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Nos momentos mais descontraídos, você fazia tudo ficar memorável. Sou imensamente apaixonado por você.</p>
+            </div>
+          </article>
 
-<h1>❤️ Para Kamille ❤️</h1>
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>08</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-8.jpg" alt="Oitavo momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Tivemos dias difíceis, em que não nos dávamos bem, mas ainda assim ficamos juntos e resolvemos tudo.</p>
+            </div>
+          </article>
 
-<p>
-Meu amor por você é infinito e verdadeiro.
-Eu não tenho palavras pra dizer o quanto te amo, meu amor.
-Você é a melhor parte dos meus dias, a pessoa que faz meu coração bater mais forte.
-Obrigado por existir e por fazer minha vida muito mais feliz.
-Eu te amo infinitamente. 🤍
-</p>
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>09</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-9.jpg" alt="Nono momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Você foi compreensiva ao entender minha situação e estava comigo mesmo quando eu não tinha quase nada para curtirmos.</p>
+            </div>
+          </article>
 
-<!-- COLOQUE SUA FOTO AQUI -->
-<img src="foto.jpg">
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>10</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-10.jpg" alt="Décimo momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Topou muitas das minhas loucuras, e muitas delas foram até por incentivo seu.</p>
+            </div>
+          </article>
 
-<br>
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>11</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-11.jpg" alt="Décimo primeiro momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Foi incrível me dedicar para ajudar você a ter uma fantasia tão legal. Isso continua refletindo hoje, pois é muito bom me dedicar a você.</p>
+            </div>
+          </article>
 
-<button onclick="mostrarMensagem()">Clique aqui ❤️</button>
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>12</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-12.jpg" alt="Décimo segundo momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Estávamos ali, só nós dois, simplesmente juntos, sem ninguém para atrapalhar.</p>
+            </div>
+          </article>
 
-<div id="mensagem">
-Eu vou te amar hoje, amanhã e por toda a eternidade. 🤍
-</div>
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>13</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-13.jpg" alt="Décimo terceiro momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Juntos com nossas gracinhas e nossas bobeiras, sentimos sensações inesquecíveis.</p>
+            </div>
+          </article>
 
-<script>
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>14</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-14.jpg" alt="Décimo quarto momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Muitas das nossas fotos parecem dignas do meme “não gostei da foto, amor”. Você linda e maravilhosa, e eu louco de amor por você.</p>
+            </div>
+          </article>
 
-function mostrarMensagem(){
-document.getElementById("mensagem").style.display="block";
-}
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>15</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-15.jpg" alt="Décimo quinto momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Muitos ataques de fofura à minha pessoa. Espero ter ainda mais momentos assim, que nunca serão esquecidos. Você é muito fofa, minha nenê.</p>
+            </div>
+          </article>
 
-function criarCoracao(){
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>16</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-16.jpg" alt="Décimo sexto momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Foi graças a essa escola, a esse curso, que encontrei minha paz, meu amor e meu lar.</p>
+            </div>
+          </article>
 
-const coracao=document.createElement("div");
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>17</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-17.jpg" alt="Décimo sétimo momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Pude acompanhar seu aniversário duas vezes e estar presente no momento em que você se tornou uma verdadeira adulta, mesmo já sendo uma há muito tempo.</p>
+            </div>
+          </article>
 
-coracao.classList.add("coracao");
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>18</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-18.jpg" alt="Décimo oitavo momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Amo tirar fotos assim com você: a sua marca registrada, linguinha para fora e muita fofura.</p>
+            </div>
+          </article>
 
-coracao.innerHTML="🤍";
+          <article class="moment moment-right reveal">
+            <div class="moment-marker"><span>19</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-19.jpg" alt="Décimo nono momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Ficar de denguinho com você é a melhor sensação, depois de te amar, é claro. Amo ficar agarradinho e fazer carinho em você.</p>
+            </div>
+          </article>
 
-coracao.style.left=Math.random()*100+"vw";
+          <article class="moment moment-left reveal">
+            <div class="moment-marker"><span>20</span></div>
+            <figure class="photo-card">
+              <img src="assets/fotos/foto-20.jpg" alt="Vigésimo momento da nossa história" />
+            </figure>
+            <div class="moment-copy">
+              <p>Por fim, quero dizer que dedico todas as flores a você, porque, assim como elas, você é linda, delicada e merece muito carinho e amor.</p>
+            </div>
+          </article>
+        </div>
+      </section>
 
+      <section class="love-divider" aria-label="Eu te amo">
+        <h2>Eu te amo <span aria-hidden="true">♥</span></h2>
+      </section>
 
-  
-coracao.style.animationDuration=(Math.random()*4+3)+"s";
+      <section class="counter-section reveal" aria-labelledby="contador-titulo">
+        <p class="eyebrow" id="contador-titulo">DESDE O NOSSO COMEÇO</p>
+        <div class="counter">
+          <div><strong id="days">365</strong><span>dias</span></div>
+          <i></i>
+          <div><strong id="hours">00</strong><span>horas</span></div>
+          <i></i>
+          <div><strong id="minutes">00</strong><span>minutos</span></div>
+          <i></i>
+          <div><strong id="seconds">00</strong><span>segundos</span></div>
+        </div>
+        <p class="counter-note">Cada segundo com você valeu e vale a pena.</p>
+      </section>
 
-document.body.appendChild(coracao);
+      <section class="finale">
+        <div class="finale-card reveal">
+          <p class="eyebrow">NOSSO FUTURO</p>
+          <h2>Cada um desses momentos me mostrou que é pra ser e será você.</h2>
+          <p>Nossa história só está começando, meu amor. Ainda temos muito pela frente. Obrigado por fazer o meu mundo ser melhor e mais leve. Eu te amo muito, minha bê.</p>
+          <button class="love-button" type="button">
+            <span>Eu te amo Kamille</span>
+            <b aria-hidden="true">♥</b>
+          </button>
+        </div>
+      </section>
 
-setTimeout(()=>{
-coracao.remove();
-},7000);
+    </main>
 
-}
-
-setInterval(criarCoracao,250);
-
-</script>
-
-</body>
-  </html>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <script src="script.js"></script>
+  </body>
+</html>
